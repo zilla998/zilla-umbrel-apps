@@ -3,7 +3,7 @@ id: zilla-strata
 name: Strata
 tagline: Local AI inference with GPU acceleration
 category: ai
-version: '0.2.20'
+version: '0.2.30'
 port: 8095
 description: >-
   Run supported local models with Strata. Place the files of one compatible model directly in Home/LLMmodels before installation. API keys are generated automatically. NVIDIA GPU access is required.
