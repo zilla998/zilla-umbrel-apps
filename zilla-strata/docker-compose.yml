@@ -1,26 +1,35 @@
+
 version: '3.7'
+
 services:
   app_proxy:
     environment:
       APP_HOST: zilla-strata_server_1
       APP_PORT: 8080
       PROXY_AUTH_ADD: 'false'
+
   server:
     image: ghcr.io/niko1221/strata:latest-cuda12
     restart: on-failure:3
+
     environment:
+      FAMILY: qwen4-35b-a3b
+      MODEL: GSQ-RCO-IQ2_S
       MODEL_PATH: /models
       CONTEXT: '4096'
       PARALLEL: '1'
       VISION: 'off'
       DRAFTING: 'off'
       GPU: '0'
-      TUNE: quick
+      TUNE: skip
+
     volumes:
       - ${APP_DATA_DIR}/data:/data
       - /home/umbrel/umbrel/home/LLMmodels:/models:ro
+
     shm_size: 2gb
     stop_grace_period: 2m
+
     ulimits:
       memlock:
         soft: -1
