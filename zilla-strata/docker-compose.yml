@@ -6,7 +6,7 @@ services:
       APP_PORT: 8080
       PROXY_AUTH_ADD: 'false'
   server:
-    image: ghcr.io/niko1221/strata:0.2.20-cuda12
+    image: ghcr.io/niko1221/strata:latest-cuda12
     restart: on-failure:3
     environment:
       MODEL_PATH: /models
