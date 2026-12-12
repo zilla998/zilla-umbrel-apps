@@ -1,0 +1,24 @@
+manifestVersion: 1
+id: zilla-strata
+name: Strata
+tagline: Local AI inference with GPU acceleration
+category: ai
+version: '0.2.20'
+port: 8095
+description: >-
+  Run supported local models with Strata. Place the files of one compatible model directly in Home/LLMmodels before installation. API keys are generated automatically. NVIDIA GPU access is required.
+developer: Niko1221
+website: https://github.com/Niko1221/Strata
+repo: https://github.com/Niko1221/Strata
+support: https://github.com/Niko1221/Strata/issues
+submitter: Zilla
+dependencies: []
+permissions:
+  - GPU
+storage:
+  dataRoot: data
+path: ''
+defaultUsername: ''
+defaultPassword: ''
+gallery: []
+releaseNotes: Initial experimental Umbrel package.
